@@ -23,3 +23,7 @@ Use an AGO template, or a custom app, or both?
 ### Random
 
 Q. How to add new individuals? 
+
+# To do
+
+- Improve the Hulda "shape": https://jsapi.maps.arcgis.com/home/item.html?id=96891b8a9e914890a3dd1784e6170e40#visualize
